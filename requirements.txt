@@ -1,0 +1,13 @@
+langchain==0.2.16 
+langchain-community==0.2.16 
+langchain-huggingface==0.0.3 
+chromadb==0.5.5 
+sentence-transformers==3.0.1 
+huggingface-hub==0.24.7 
+transformers==4.43.3 
+pypdf==4.3.1 
+tiktoken==0.7.0 
+python-dotenv==1.0.1
+streamlit
+google-genai
+docx2txt
