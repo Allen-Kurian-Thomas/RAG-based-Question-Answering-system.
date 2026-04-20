@@ -69,7 +69,6 @@ streamlit run streamlit_app.py
 ├── .env                  # API keys (not tracked by Git)
 ├── .gitignore            # Git ignore rules
 ├── data/
-│   ├── clean_laptops.csv # Sample dataset
 │   └── uploads/          # Directory for temp document storage
 └── chroma_db/            # Local vector database storage
 ```
@@ -85,4 +84,4 @@ streamlit run streamlit_app.py
 
 ---
 
-**Developed by Allen Kurian Thomas | Exult Global Intern**
+**Developed by Allen Kurian Thomas
